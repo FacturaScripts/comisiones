@@ -1,0 +1,155 @@
+{
+  "base_url": "https://facturascripts.localhost/",
+  "login": true,
+  "viewport": {
+    "width": 1280,
+    "height": 800,
+    "scale": 1
+  },
+  "redact": {
+    "replace": {
+      "Distribuciones Mediterráneo": "Mi Empresa"
+    }
+  },
+  "hide": [
+    ".toast"
+  ],
+  "output_dir": "Doc/Assets/comisiones-de-agentes-por-venta",
+  "captures": [
+    {
+      "name": "01-menu-agentes",
+      "url": "Dashboard",
+      "steps": [
+        {
+          "click": "text=Administrador"
+        }
+      ],
+      "highlight": [
+        {
+          "target": "text=Administrador",
+          "label": "1"
+        },
+        {
+          "target": ".dropdown-menu.show >> text=Agentes",
+          "label": "2",
+          "arrow": "right"
+        }
+      ],
+      "clip": [
+        "nav.navbar",
+        ".dropdown-menu.show"
+      ]
+    },
+    {
+      "name": "02-listado-de-comisiones",
+      "url": "ListAgente?activetab=ListComision",
+      "highlight": [
+        {
+          "target": "a[href=\"#ListComision\"]",
+          "label": "1"
+        },
+        {
+          "target": "text=Nuevo",
+          "label": "2"
+        }
+      ]
+    },
+    {
+      "name": "03-nueva-comision",
+      "url": "EditComision",
+      "steps": [
+        {
+          "fill": "input[name=\"porcentaje\"]",
+          "value": "7"
+        },
+        {
+          "fill": "input[name=\"prioridad\"]",
+          "value": "2"
+        },
+        {
+          "select": "select[name=\"codfamilia\"]",
+          "value": "COMFAM"
+        }
+      ],
+      "highlight": [
+        {
+          "target": "[data-field=\"codagente\"]",
+          "label": "1"
+        },
+        {
+          "target": "input[name=\"porcentaje\"]",
+          "label": "2"
+        },
+        {
+          "target": "input[name=\"prioridad\"]",
+          "label": "3"
+        },
+        {
+          "target": "[data-field=\"codcliente\"]",
+          "label": "4"
+        },
+        {
+          "target": "select[name=\"codfamilia\"]",
+          "label": "5"
+        }
+      ]
+    },
+    {
+      "name": "04-comision-de-una-linea",
+      "url": "EditFacturaCliente?code=1188",
+      "steps": [
+        {
+          "eval": "(function(){var e=document.querySelector('[name^=linetotal_]');while(e&&!e.querySelector('button.btn-outline-danger,button.btn-danger'))e=e.parentElement;var b=Array.from(e.querySelectorAll('button')).find(function(x){return !/danger/.test(x.className)});b.click();})()"
+        },
+        {
+          "wait": 900
+        }
+      ],
+      "highlight": [
+        {
+          "target": ".modal.show >> text=% Comisión",
+          "label": "1"
+        }
+      ]
+    },
+    {
+      "name": "05-total-de-la-comision",
+      "url": "EditFacturaCliente?code=1188",
+      "steps": [
+        {
+          "eval": "(function(){var b=Array.from(document.querySelectorAll('button')).find(function(x){return x.querySelector('.fa-plus')&&!x.textContent.trim()});b.click();})()"
+        },
+        {
+          "wait": 900
+        }
+      ],
+      "highlight": [
+        {
+          "target": ".modal.show >> text=Comisión",
+          "label": "1"
+        }
+      ]
+    },
+    {
+      "name": "06-editar-comision",
+      "url": "EditFacturaCliente?code=1188",
+      "steps": [
+        {
+          "click": "text=Detalle"
+        },
+        {
+          "wait": 900
+        },
+        {
+          "scroll_to": "select[name=\"editcomision\"]"
+        }
+      ],
+      "highlight": [
+        {
+          "target": "select[name=\"editcomision\"]",
+          "label": "1"
+        }
+      ]
+    }
+  ]
+}

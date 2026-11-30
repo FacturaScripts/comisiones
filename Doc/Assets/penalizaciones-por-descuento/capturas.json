@@ -1,0 +1,88 @@
+{
+  "base_url": "https://facturascripts.localhost/",
+  "login": true,
+  "viewport": {
+    "width": 1280,
+    "height": 800,
+    "scale": 1
+  },
+  "redact": {
+    "replace": {
+      "Distribuciones Mediterráneo": "Mi Empresa"
+    }
+  },
+  "hide": [
+    ".toast"
+  ],
+  "output_dir": "Doc/Assets/penalizaciones-por-descuento",
+  "captures": [
+    {
+      "name": "01-listado-de-penalizaciones",
+      "url": "ListAgente?activetab=ListComisionPenalizacion",
+      "highlight": [
+        {
+          "target": "a[href=\"#ListComisionPenalizacion\"]",
+          "label": "1"
+        },
+        {
+          "target": "text=Nuevo",
+          "label": "2"
+        }
+      ]
+    },
+    {
+      "name": "02-nueva-penalizacion",
+      "url": "EditComisionPenalizacion",
+      "steps": [
+        {
+          "fill": "input[name=\"dto_desde\"]",
+          "value": "1"
+        },
+        {
+          "fill": "input[name=\"dto_hasta\"]",
+          "value": "10"
+        },
+        {
+          "fill": "input[name=\"penalizacion\"]",
+          "value": "5"
+        }
+      ],
+      "highlight": [
+        {
+          "target": "[data-field=\"codagente\"]",
+          "label": "1"
+        },
+        {
+          "target": "input[name=\"dto_desde\"]",
+          "label": "2"
+        },
+        {
+          "target": "input[name=\"dto_hasta\"]",
+          "label": "3"
+        },
+        {
+          "target": "input[name=\"penalizacion\"]",
+          "label": "4"
+        }
+      ]
+    },
+    {
+      "name": "03-comision-penalizada",
+      "url": "EditFacturaCliente?code=1188",
+      "steps": [
+        {
+          "eval": "(function(){var e=document.querySelector('[name^=linetotal_]');while(e&&!e.querySelector('button.btn-outline-danger,button.btn-danger'))e=e.parentElement;var b=Array.from(e.querySelectorAll('button')).find(function(x){return !/danger/.test(x.className)});b.click();})()"
+        },
+        {
+          "wait": 900
+        }
+      ],
+      "highlight": [
+        {
+          "target": ".modal.show >> text=% Comisión",
+          "label": "1"
+        }
+      ]
+    }
+  ]
+}

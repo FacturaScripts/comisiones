@@ -1,0 +1,35 @@
+{
+    "User": {
+        "comisiones-de-agentes-por-venta.md": {
+            "title": "Gestión de Comisiones de Agentes por Venta",
+            "title_short": "Gestión de Comisiones de Agentes por Venta",
+            "ordernum": 1,
+            "controllers": "ListAgente,EditComision,EditAlbaranCliente,EditFacturaCliente",
+            "keywords": "agentes,comisiones,ventas,prioridad,configuración",
+            "youtubeid": "IJw23EEkE5w",
+            "visibility": true,
+            "idpublication": 991
+        },
+        "penalizaciones-por-descuento.md": {
+            "title": "Penalizaciones por descuento aplicadas a comisiones",
+            "title_short": "Penalizaciones por descuento aplicadas a comisiones",
+            "ordernum": 2,
+            "controllers": "ListAgente,EditComisionPenalizacion",
+            "keywords": "comisión,penalización",
+            "youtubeid": "0nkJl3X5wyA",
+            "visibility": true,
+            "idpublication": 1107
+        },
+        "liquidacion-de-comisiones.md": {
+            "title": "Liquidación de Comisiones de Venta",
+            "title_short": "Liquidación de comisiones de venta",
+            "ordernum": 3,
+            "controllers": "ListAgente,EditLiquidacionComision,MisComisiones",
+            "keywords": "liquidación,comisiones,venta,agentes comerciales",
+            "youtubeid": "h0fy9X9g_rw",
+            "visibility": true,
+            "idpublication": 992
+        }
+    },
+    "Dev": {}
+}

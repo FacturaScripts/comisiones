@@ -1,0 +1,182 @@
+{
+  "base_url": "https://facturascripts.localhost/",
+  "login": true,
+  "viewport": {
+    "width": 1280,
+    "height": 800,
+    "scale": 1
+  },
+  "redact": {
+    "replace": {
+      "Distribuciones Mediterráneo": "Mi Empresa"
+    }
+  },
+  "hide": [
+    ".toast"
+  ],
+  "output_dir": "Doc/Assets/liquidacion-de-comisiones",
+  "captures": [
+    {
+      "name": "01-listado-de-liquidaciones",
+      "url": "ListAgente?activetab=ListLiquidacionComision",
+      "highlight": [
+        {
+          "target": "text=Nuevo",
+          "label": "1"
+        },
+        {
+          "target": "text=Generar",
+          "label": "2"
+        }
+      ]
+    },
+    {
+      "name": "02-generar-liquidaciones",
+      "url": "ListAgente?activetab=ListLiquidacionComision",
+      "steps": [
+        {
+          "click": "text=Generar"
+        },
+        {
+          "wait": 900
+        }
+      ],
+      "highlight": [
+        {
+          "target": ".modal.show input[name=\"datefrom\"]",
+          "label": "1"
+        },
+        {
+          "target": ".modal.show input[name=\"dateto\"]",
+          "label": "2"
+        },
+        {
+          "target": ".modal.show select[name=\"idempresa\"]",
+          "label": "3"
+        },
+        {
+          "target": ".modal.show select[name=\"codserie\"]",
+          "label": "4"
+        }
+      ]
+    },
+    {
+      "name": "03-liquidaciones-generadas",
+      "url": "ListAgente?activetab=ListLiquidacionComision",
+      "steps": [
+        {
+          "click": "text=Generar"
+        },
+        {
+          "wait": 900
+        },
+        {
+          "click": ".modal.show button.btn-primary",
+          "allow_change": true
+        },
+        {
+          "wait": 3500
+        }
+      ]
+    },
+    {
+      "name": "04-ficha-de-la-liquidacion",
+      "url": "EditLiquidacionComision?code=3",
+      "highlight": [
+        {
+          "target": "text=Crear factura",
+          "label": "1",
+          "arrow": "up"
+        },
+        {
+          "target": ".btn-success",
+          "nth": 1,
+          "label": "2"
+        },
+        {
+          "target": "text=Calcular...",
+          "label": "3"
+        }
+      ]
+    },
+    {
+      "name": "05-anadir-facturas",
+      "url": "EditLiquidacionComision?code=3",
+      "steps": [
+        {
+          "click": ".btn-success",
+          "nth": 1
+        },
+        {
+          "wait": 900
+        }
+      ]
+    },
+    {
+      "name": "06-recalcular-comisiones",
+      "url": "EditLiquidacionComision?code=3",
+      "steps": [
+        {
+          "eval": "document.querySelectorAll('input[name=\"code[]\"]').forEach(function(c){c.checked=true;})"
+        },
+        {
+          "click": "text=Calcular...",
+          "allow_change": true
+        },
+        {
+          "wait": 2500
+        }
+      ],
+      "highlight": [
+        {
+          "target": "text=Confirmar",
+          "label": "1"
+        }
+      ]
+    },
+    {
+      "name": "07-convertir-en-proveedor",
+      "url": "EditAgente?code=4",
+      "highlight": [
+        {
+          "target": "text=Convertir en proveedor",
+          "label": "1",
+          "arrow": "up"
+        }
+      ]
+    },
+    {
+      "name": "08-agente-convertido",
+      "url": "EditAgente?code=4",
+      "steps": [
+        {
+          "click": "text=Convertir en proveedor",
+          "allow_change": true
+        },
+        {
+          "wait": 2500
+        }
+      ]
+    },
+    {
+      "name": "09-liquidacion-facturada",
+      "url": "EditLiquidacionComision?code=3",
+      "highlight": [
+        {
+          "target": "text=Factura generada",
+          "label": "1"
+        }
+      ]
+    },
+    {
+      "name": "10-informe-del-agente",
+      "url": "MisComisiones?codagente=4",
+      "highlight": [
+        {
+          "target": "select[name=\"codagente\"]",
+          "label": "1"
+        }
+      ]
+    }
+  ]
+}
