@@ -8,7 +8,33 @@
             "keywords": "agentes,comisiones,ventas,prioridad,configuración",
             "youtubeid": "IJw23EEkE5w",
             "visibility": true,
-            "idpublication": 991
+            "idpublication": 991,
+            "assets": {
+                "Assets/comisiones-de-agentes-por-venta/01-menu-agentes.png": {
+                    "url": "/MyFiles/2026/11/8723_forja_y65cz9aw0s_01_menu_agentes.png?myft=90422414f9ff06d3b41333d8fac751c02ad051e377833fec4b8667caa69862b0",
+                    "sha256": "fef7309963e9cf01c144b8d7e60370d100f859ea8003901df2978e9f2eb11a38"
+                },
+                "Assets/comisiones-de-agentes-por-venta/02-listado-de-comisiones.png": {
+                    "url": "/MyFiles/2026/11/8724_forja_gachgmky1v_02_listado_de_comisiones.png?myft=a1b3dee682744977986ef2f54f59e8dfec6f83714bdb5aa6d8e8bdf02c6a12d9",
+                    "sha256": "a776c40651debdd664b6d10c1265065bf5881ed59bbe6f6ba2e46f3caa17956f"
+                },
+                "Assets/comisiones-de-agentes-por-venta/03-nueva-comision.png": {
+                    "url": "/MyFiles/2026/11/8725_forja_miaccsk23p_03_nueva_comision.png?myft=275b8b384712d738d66879042cfbfb1a72d09aa24cf65fe3db2f54fa54c387d4",
+                    "sha256": "525b5e333a88b2b30c16729be90a6b2431a377c2b62f835fe5ad14873cf6370c"
+                },
+                "Assets/comisiones-de-agentes-por-venta/04-comision-de-una-linea.png": {
+                    "url": "/MyFiles/2026/11/8726_forja_jeafrlxbtf_04_comision_de_una_linea.png?myft=06006ced96bf3debc2cf31d551386c35c5d27f281198d3d312ae40fd30643d62",
+                    "sha256": "93aed230934245c5e3d6eea140b77d351d25589568204b601f55f17108d8a871"
+                },
+                "Assets/comisiones-de-agentes-por-venta/05-total-de-la-comision.png": {
+                    "url": "/MyFiles/2026/11/8727_forja_zioxbmhfi4_05_total_de_la_comision.png?myft=34cb584d345c4cdcd580fa211304bd9deec74318c48bc5f2bb20759cc753dd87",
+                    "sha256": "1d7062475fd590b55646a8903610add7611b5db0ece88314b0f4bcb74937a550"
+                },
+                "Assets/comisiones-de-agentes-por-venta/06-editar-comision.png": {
+                    "url": "/MyFiles/2026/11/8728_forja_cxp9p7djgl_06_editar_comision.png?myft=cfc146cfb83383395ebcd36c27671a5328afa95bcd16b75463dc064c58e514e6",
+                    "sha256": "3cfa15345c353690ef28b2bd3886676f46c24e02b2d5e53b892451a8d71ed29e"
+                }
+            }
         },
         "penalizaciones-por-descuento.md": {
             "title": "Penalizaciones por descuento aplicadas a comisiones",
@@ -18,7 +44,21 @@
             "keywords": "comisión,penalización",
             "youtubeid": "0nkJl3X5wyA",
             "visibility": true,
-            "idpublication": 1107
+            "idpublication": 1107,
+            "assets": {
+                "Assets/penalizaciones-por-descuento/01-listado-de-penalizaciones.png": {
+                    "url": "/MyFiles/2026/11/8729_forja_e48opvjadp_01_listado_de_penalizaciones.png?myft=9b3d19f99c220a67d9e4e0317c39d6c5bf957b8fc0687a33d290f96e0d16ae50",
+                    "sha256": "c374a56e4cfcff99b032ae7bf98c2cef22ec885c2917b9b5d8159b04a5af7401"
+                },
+                "Assets/penalizaciones-por-descuento/02-nueva-penalizacion.png": {
+                    "url": "/MyFiles/2026/11/8730_forja_r7qgkbd3zr_02_nueva_penalizacion.png?myft=9a8e7b7ae76e0b63c2395e95066c4be62d238663f00b72781063a071ee7d5f7f",
+                    "sha256": "b6957e28318955ee8533b31f443a3332e7ed01ac18b7e3daa1e79353f6c18b77"
+                },
+                "Assets/penalizaciones-por-descuento/03-comision-penalizada.png": {
+                    "url": "/MyFiles/2026/11/8731_forja_qp5elgeeug_03_comision_penalizada.png?myft=efece1943e9adf35df7fb2c50e36b6f1c808580914b0bde06e7876fa98b511d3",
+                    "sha256": "93aed230934245c5e3d6eea140b77d351d25589568204b601f55f17108d8a871"
+                }
+            }
         },
         "liquidacion-de-comisiones.md": {
             "title": "Liquidación de Comisiones de Venta",
@@ -28,7 +68,49 @@
             "keywords": "liquidación,comisiones,venta,agentes comerciales",
             "youtubeid": "h0fy9X9g_rw",
             "visibility": true,
-            "idpublication": 992
+            "idpublication": 992,
+            "assets": {
+                "Assets/liquidacion-de-comisiones/01-listado-de-liquidaciones.png": {
+                    "url": "/MyFiles/2026/11/8732_forja_ap3tns6anb_01_listado_de_liquidaciones.png?myft=4613366e274b2f3d5109f88c0e9d4dcb4e09ee66515a659fb291913d13f366f3",
+                    "sha256": "f4afb037e9414faefa01b0c2d2d327f71a73eae2de733a4b8e08d929a9960e2f"
+                },
+                "Assets/liquidacion-de-comisiones/02-generar-liquidaciones.png": {
+                    "url": "/MyFiles/2026/11/8733_forja_ujwdy02ecw_02_generar_liquidaciones.png?myft=6a0d45cc44bcf7c50c5d27ceaff4d8bfc9be148ca0f5025743f66d7a22faa178",
+                    "sha256": "42ce229362316a7f38862b6cd44720295078560fba85e0421542b4ec69e55d37"
+                },
+                "Assets/liquidacion-de-comisiones/03-liquidaciones-generadas.png": {
+                    "url": "/MyFiles/2026/11/8734_forja_i6zpz87vjr_03_liquidaciones_generadas.png?myft=f453ddc33e68a47cf0719605491bdc6196bbd685739b99cb0bec7195fa73ad66",
+                    "sha256": "0efc418635cfb5486b5cb3ca8dcd53c25b48e84366a5230fa743081443e277d6"
+                },
+                "Assets/liquidacion-de-comisiones/04-ficha-de-la-liquidacion.png": {
+                    "url": "/MyFiles/2026/11/8735_forja_sc3o8fsazu_04_ficha_de_la_liquidacion.png?myft=c7051be308413e77e977cd66a882159d378c323bc15bfbbd702858615401a056",
+                    "sha256": "6a9d51281bc46432caa8f5e64bd1010016e0d20f9fd0363d3cdcd8702a7ae6ea"
+                },
+                "Assets/liquidacion-de-comisiones/05-anadir-facturas.png": {
+                    "url": "/MyFiles/2026/11/8736_forja_xry4jrf8y2_05_anadir_facturas.png?myft=b38f300d8733795c6d9de13e082e6a84da9e6742e0208d4300e739f3ee69c92c",
+                    "sha256": "d32184d5802890e86719a609ef7a61076aa1658b5742a8d667b23e3a959967f6"
+                },
+                "Assets/liquidacion-de-comisiones/06-recalcular-comisiones.png": {
+                    "url": "/MyFiles/2026/11/8737_forja_bvt8rtqznk_06_recalcular_comisiones.png?myft=410c62bbbe78e8983ab1dd0a9ca965f29ed3d99b9d292036aa27fb35e3ce0cc2",
+                    "sha256": "1491d709ed57ab6110b1c0343b976ef64380892a01bea5f24ec7d1f536c1beeb"
+                },
+                "Assets/liquidacion-de-comisiones/07-convertir-en-proveedor.png": {
+                    "url": "/MyFiles/2026/11/8738_forja_y4pcps1jt1_07_convertir_en_proveedor.png?myft=6daf1077821dbc92604a9084c65b76fd581b05d8c01bfd0e8d519ab3aa598db5",
+                    "sha256": "defed28dc97650ef591b111e7b4a0d6b56f2932b2abd0b71a15ff5a934fb86b5"
+                },
+                "Assets/liquidacion-de-comisiones/08-agente-convertido.png": {
+                    "url": "/MyFiles/2026/11/8739_forja_aacmxk7rtl_08_agente_convertido.png?myft=bef15ba00164e7e4b241fd7e9a09e7f3c3eb2816fbffb87fa893ce5acf3cf1f6",
+                    "sha256": "dcec5ab933a2546fd3674f5055d246a491d7b6e13d9eae6fb88741f81f42c066"
+                },
+                "Assets/liquidacion-de-comisiones/09-liquidacion-facturada.png": {
+                    "url": "/MyFiles/2026/11/8740_forja_rz3amrs9vn_09_liquidacion_facturada.png?myft=3bab4ec1d271a70620870002082abead4965d750175a4263d08ca8877dc0c364",
+                    "sha256": "c12331577111f132af196b5ab69bd136b18a1d9d03d0845171344b914204c17f"
+                },
+                "Assets/liquidacion-de-comisiones/10-informe-del-agente.png": {
+                    "url": "/MyFiles/2026/11/8741_forja_s3swxwaw88_10_informe_del_agente.png?myft=7a2f183187e6090f7889879b09cbabbfe49172266829bc3ca7b4a620a1fd306b",
+                    "sha256": "c19bd4aaf1fb4c93e389a679a098fcb8489f9d1c671cc7af55a38b72fec2b8a0"
+                }
+            }
         }
     },
     "Dev": {}
