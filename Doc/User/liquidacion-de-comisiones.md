@@ -12,7 +12,7 @@ Pulsa **Generar**. En la ventana elige la **Empresa** (3), la **Serie** (4) y, s
 
 ![Ventana Generar liquidaciones con las fechas, la empresa y la serie marcadas](../Assets/liquidacion-de-comisiones/02-generar-liquidaciones.png)
 
-Se crea una liquidación por cada agente que tenga facturas con comisión, de esa empresa y esa serie, todavía sin liquidar. Al terminar, el programa indica cuántas ha creado.
+Se crea una liquidación por cada agente que tenga facturas de esa empresa y esa serie, todavía sin liquidar. Al terminar, el programa indica cuántas ha creado.
 
 ![Listado con las liquidaciones nuevas](../Assets/liquidacion-de-comisiones/03-liquidaciones-generadas.png)
 

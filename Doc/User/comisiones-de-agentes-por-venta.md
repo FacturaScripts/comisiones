@@ -48,7 +48,7 @@ La comisión se calcula al crear o modificar el documento, para los documentos d
 
 ![Ventana de una línea con el porcentaje de comisión marcado](../Assets/comisiones-de-agentes-por-venta/04-comision-de-una-linea.png)
 
-- Para ver el total, pulsa el botón **+** del pie de la factura: la ventana **Detalle Pie de página** muestra la **Comisión** (1) total del documento.
+- Para ver el total, depende del ajuste **Posición del Total** (**menú Administrador** → **Panel de control** → pestaña **Por defecto**). Con **Mostrar en ventana auxiliar** (el valor por defecto), pulsa el botón **+** del pie de la factura: la ventana **Detalle Pie de página** muestra la **Comisión** (1) total del documento. Con **Mostrar en pie de documento**, la **Comisión** aparece directamente en el pie de la factura.
 
 ![Ventana del pie de página con el total de la comisión marcado](../Assets/comisiones-de-agentes-por-venta/05-total-de-la-comision.png)
 
